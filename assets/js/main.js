@@ -60,7 +60,7 @@
     }));
     corrige.addEventListener('click', () => {
       escolha = null; marcar();
-      voto.textContent = 'Seu voto'; msg.textContent = 'Escolha SIM ou NÃO e aperte CONFIRMA.';
+      voto.textContent = '\u00a0'; msg.textContent = 'Escolha SIM ou NÃO e aperte CONFIRMA.';
     });
     branco.addEventListener('click', () => {
       escolha = null; marcar();
@@ -68,12 +68,12 @@
     });
     confirma.addEventListener('click', () => {
       if (!escolha) { msg.textContent = 'Escolha SIM ou NÃO primeiro.'; return; }
-      encerrar('Voto: ' + NOMES[escolha], 'Voto confirmado. A carta virou: veja quem propôs e o que aconteceu de verdade.');
+      encerrar(NOMES[escolha], 'Voto confirmado. A carta virou: veja quem propôs e o que aconteceu de verdade.');
     });
     $('#t-denovo').addEventListener('click', () => {
       escolha = null; marcar(); travar(false); virar(false);
       depois.classList.remove('visivel');
-      voto.textContent = 'Seu voto'; msg.textContent = 'Escolha SIM ou NÃO e aperte CONFIRMA.';
+      voto.textContent = '\u00a0'; msg.textContent = 'Escolha SIM ou NÃO e aperte CONFIRMA.';
       opcoes[0].focus();
     });
   }
@@ -91,6 +91,34 @@
       if (e.key === 'ArrowRight') { e.preventDefault(); passo(1); }
       if (e.key === 'ArrowLeft') { e.preventDefault(); passo(-1); }
     });
+  }
+
+  /* Simulação ilustrativa de Knowledge Tracing (modelo BKT clássico).
+     Valores de exemplo, não estimados de dados reais:
+     chance inicial 20%, aprender a cada tentativa 15%, descuido 10%, chute 20%. */
+  const simAcerto = $('#sim-acerto');
+  if (simAcerto) {
+    const P = { inicial: .2, aprender: .15, descuido: .1, chute: .2 };
+    const lista = $('#sim-respostas'), barra = $('#sim-barra'), texto = $('#sim-texto');
+    let p = P.inicial, respostas = [];
+    const mostrar = () => {
+      const pct = Math.round(p * 100);
+      barra.style.width = pct + '%';
+      texto.innerHTML = 'Chance estimada de já dominar o conceito: <b>' + pct + '%</b>';
+      lista.innerHTML = respostas.map((r, i) => `<li class="${r ? 'ok' : 'erro'}" aria-label="Resposta ${i + 1}: ${r ? 'acertou' : 'errou'}">${r ? '✓' : '✕'}</li>`).join('');
+    };
+    const responder = certo => {
+      if (respostas.length >= 10) { texto.innerHTML += ' <span>(limite de 10 respostas: aperte Recomeçar)</span>'; return; }
+      const dado = certo
+        ? p * (1 - P.descuido) / (p * (1 - P.descuido) + (1 - p) * P.chute)
+        : p * P.descuido / (p * P.descuido + (1 - p) * (1 - P.chute));
+      p = dado + (1 - dado) * P.aprender;
+      respostas.push(certo); mostrar();
+    };
+    simAcerto.addEventListener('click', () => responder(true));
+    $('#sim-erro').addEventListener('click', () => responder(false));
+    $('#sim-zerar').addEventListener('click', () => { p = P.inicial; respostas = []; mostrar(); });
+    mostrar();
   }
 
   /* Copiar e-mail */
