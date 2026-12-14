@@ -18,7 +18,7 @@ Sem framework e sem dependências. Para ver localmente, abra `index.html` ou rod
 ## Publicar
 
 Funciona em qualquer hospedagem estática (GitHub Pages, Netlify, Vercel, Cloudflare Pages).
-Depois de ter o domínio, troque `assets/img/og.png` na tag `og:image` pelo endereço completo (por exemplo `https://seudominio.com.br/assets/img/og.png`) e adicione `<link rel="canonical">`.
+Endereço: https://politiq.encoredesignstudio.com.br (já configurado em `og:image`, `og:url` e `canonical`). Se o endereço mudar, atualize essas três tags no `index.html`.
 
 ## Conteúdo
 
