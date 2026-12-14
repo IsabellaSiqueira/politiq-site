@@ -250,21 +250,20 @@ a:hover .seta{transform:translateX(4px)}
   .indice__item{grid-template-columns:48px 3.2ch minmax(0,1fr);grid-template-areas:"cor n nome" "cor n modo" "papel papel papel";row-gap:4px}
   .indice__papel{padding-top:6px}
 }
-/* Trilha do app: exemplo, marcado como tal */
-.trilha{background:var(--cinza-fundo);border-top:var(--borda);padding:var(--e-6)}
-.trilha__aviso{display:inline-block;font-weight:700;font-size:var(--t-rotulo);background:var(--amarelo);padding:4px 10px;margin-bottom:var(--e-4)}
-.trilha ol{display:grid;gap:var(--e-3)}
-.trilha li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--e-4);align-items:center}
-.no{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--branco);border:var(--borda);font-weight:700;font-size:.875rem}
-.dominado .no{background:var(--azul);color:var(--branco);border-color:var(--azul)}
-.proximo .no{background:var(--amarelo)}
-.trilha .conceito{font-weight:700;display:block}
-.trilha .pre{display:block;font-size:.875rem;color:var(--cinza-texto)}
-.trilha figcaption{margin-top:var(--e-5);font-size:.8125rem;color:var(--cinza-texto)}
-.chave{display:inline-flex;align-items:center;gap:6px;margin-right:var(--e-4)}
-.chave::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid var(--tinta);background:var(--branco)}
-.chave--dominado::before{background:var(--azul);border-color:var(--azul)}
-.chave--proximo::before{background:var(--amarelo)}
+/* Telas do app: protótipo do Figma, em moldura de celular, como trilho horizontal */
+.produto--app{align-items:start}
+.produto--app .produto__texto + .produto__texto{align-self:end}
+.telas{grid-column:1/-1}
+.telas__lista{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.5vw,32px)}
+.telas__lista li{display:flex;flex-direction:column;gap:var(--e-3)}
+.telas__lista img{width:100%;height:auto;border:var(--borda);border-radius:28px;box-shadow:5px 5px 0 var(--tinta);background:var(--branco)}
+.telas__lista span{font-weight:700;font-size:var(--t-pequeno)}
+.telas figcaption{margin-top:var(--e-6);padding-top:var(--e-4);border-top:1px solid #d6d6d6;font-size:var(--t-rotulo);color:var(--cinza-texto);max-width:80ch}
+.telas figcaption b{color:var(--tinta)}
+@media (max-width:900px){
+  .telas__lista{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 8px 16px 2px;gap:var(--e-4)}
+  .telas__lista li{flex:0 0 min(62vw,240px);scroll-snap-align:start}
+}
 
 /* ---------- 5. A partida ---------- */
 .partida{background:var(--cinza-fundo);border-block:1px solid #e2e2e2}
