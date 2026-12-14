@@ -345,6 +345,9 @@ a:hover .seta{transform:translateX(4px)}
 .simulacao__medidor{margin-top:var(--e-5)}
 .simulacao__barra{height:22px;border:2px solid var(--tinta);background:var(--branco)}
 .simulacao__barra span{display:block;height:100%;width:20%;background:var(--azul);transition:width var(--t-medio) var(--curva)}
+.simulacao .botao--texto{padding-inline:0}
+.simulacao .botao:disabled{opacity:.45;cursor:not-allowed;box-shadow:none;transform:none}
+.simulacao__limite{font-size:.9375rem;color:var(--cinza-texto)}
 .simulacao__medidor p{margin-top:var(--e-2)}
 .simulacao figcaption{grid-column:1/-1;font-size:.875rem;color:var(--cinza-texto);max-width:80ch}
 .ciclo{margin-top:var(--e-8);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));counter-reset:passo}

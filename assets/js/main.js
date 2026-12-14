@@ -106,9 +106,12 @@
       barra.style.width = pct + '%';
       texto.innerHTML = 'Chance estimada de já dominar o conceito: <b>' + pct + '%</b>';
       lista.innerHTML = respostas.map((r, i) => `<li class="${r ? 'ok' : 'erro'}" aria-label="Resposta ${i + 1}: ${r ? 'acertou' : 'errou'}">${r ? '✓' : '✕'}</li>`).join('');
+      const cheio = respostas.length >= 10;
+      simAcerto.disabled = cheio; $('#sim-erro').disabled = cheio;
+      if (cheio) texto.innerHTML += '<br><span class="simulacao__limite">Chegou a 10 respostas. Aperte Recomeçar para testar de novo.</span>';
     };
     const responder = certo => {
-      if (respostas.length >= 10) { texto.innerHTML += ' <span>(limite de 10 respostas: aperte Recomeçar)</span>'; return; }
+      if (respostas.length >= 10) return;
       const dado = certo
         ? p * (1 - P.descuido) / (p * (1 - P.descuido) + (1 - p) * P.chute)
         : p * P.descuido / (p * P.descuido + (1 - p) * (1 - P.chute));
