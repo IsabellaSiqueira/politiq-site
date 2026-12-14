@@ -5,7 +5,11 @@ Site de uma página do PolitiQ, iniciativa apartidária de educação cívica pa
 ## Estrutura
 
 ```
-index.html            conteúdo e marcação semântica
+index.html            home
+professores.html      página para professores e escolas
+pesquisa.html         página de pesquisa (Knowledge Tracing)
+parceiros.html        página para parceiros
+                      (cabeçalho e rodapé repetidos nas 4: ao mudar um, mude nos outros)
 assets/css/tokens.css cores, tipos, espaços, grid e motion (design tokens)
 assets/css/main.css   estilos por seção
 assets/js/main.js     menu, urna da Pauta 11, baralho, cópia de e-mail e formulário
