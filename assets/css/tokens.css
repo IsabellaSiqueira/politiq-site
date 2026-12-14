@@ -1,0 +1,73 @@
+/* PolitiQ · design tokens
+   Cores da marca preservadas; papéis definidos no doc de direção de arte. */
+
+@font-face{font-family:"Anton";src:url(../fonts/anton-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Shrikhand";src:url(../fonts/shrikhand-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../fonts/dm-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../fonts/dm-sans-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../fonts/dm-sans-700.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  /* Cores da marca */
+  --branco:#FFFFFF;
+  --tinta:#141414;
+  --amarelo:#FFC928;   /* Amarelo Sol */
+  --vermelho:#E8402B;  /* Vermelho Comício */
+  --azul:#2B4FD8;      /* Azul Plenário */
+  --rosa:#FF8FC8;      /* Rosa Lambe-lambe */
+  --verde:#1E9E5A;     /* Verde Urna: só ação de confirmar */
+  --laranja:#FF7A1A;   /* Laranja Corrige */
+
+  /* Neutros de apoio */
+  --cinza-texto:#5C5C5C; /* 6,7:1 sobre branco */
+  --cinza-fundo:#F4F4F4;
+  --linha:#141414;
+
+  /* Papéis */
+  --cor-primaria:var(--azul);
+  --cor-destaque:var(--amarelo);
+  --cor-acao:var(--verde);
+  --cor-link:var(--azul);
+  --foco:var(--azul);
+
+  /* Categorias das cartas */
+  --c-pauta:var(--azul);
+  --c-contexto:var(--laranja);
+  --c-bancada:var(--amarelo);
+  --c-articulacao:var(--rosa);
+  --c-acontecimento:var(--vermelho);
+  --c-missao:var(--tinta);
+
+  /* Tipografia */
+  --f-display:"Anton",Impact,"Arial Narrow Bold",sans-serif;
+  --f-texto:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-marca:"Shrikhand","DM Sans",serif;
+
+  --t-hero:clamp(3.5rem,9vw,8rem);      /* 56 a 128px */
+  --t-a:clamp(2.5rem,5.6vw,4.5rem);     /* 40 a 72px */
+  --t-b:clamp(1.875rem,3.2vw,2.75rem);  /* 30 a 44px */
+  --t-sub:clamp(1.375rem,2.2vw,1.75rem);/* 22 a 28px */
+  --t-num:clamp(1.75rem,3vw,2.5rem);    /* 28 a 40px */
+  --t-corpo:1.125rem;                   /* 18px */
+  --t-pequeno:1rem;                     /* 16px */
+  --t-rotulo:.875rem;                   /* 14px */
+
+  /* Espaço (escala de 4px) */
+  --e-1:4px;--e-2:8px;--e-3:12px;--e-4:16px;--e-5:24px;--e-6:32px;--e-7:48px;--e-8:64px;--e-9:96px;--e-10:128px;
+  --secao:clamp(64px,10vw,128px);
+
+  /* Grid */
+  --conteudo:1200px;
+  --margem:clamp(20px,5vw,64px);
+  --gap:24px;
+
+  /* Forma */
+  --raio:10px;
+  --borda:3px solid var(--linha);
+
+  /* Motion */
+  --t-rapido:160ms;
+  --t-medio:240ms;
+  --t-lento:480ms;
+  --curva:cubic-bezier(.2,.7,.2,1);
+}
