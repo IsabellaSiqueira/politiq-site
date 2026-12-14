@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PolitiQ · Política se aprende jogando</title>
-<meta name="claude:search" content="Site institucional de uma iniciativa apartidária de educação cívica para o Ensino Médio. Abre com um leque de cartas reais de um jogo em que a turma vira um plenário, traz uma urna em que se vota numa proposta de lei real e a carta vira, a ficha do jogo, um diagrama da partida, seis combinados em forma de manifesto, uma simulação ilustrativa de Knowledge Tracing e formas de participar. Visual editorial branco com réguas e momentos de cartaz em amarelo, azul e preto.">
-<meta name="description" content="PolitiQ é uma iniciativa apartidária de educação cívica para o Ensino Médio: um jogo de cartas em que a turma vira um plenário e um app de desafios curtos, com pesquisa em Knowledge Tracing.">
+<meta name="claude:search" content="Página inicial de uma iniciativa apartidária de educação política para o Ensino Médio: leque de cartas, urna para votar numa proposta de lei real, os dois formatos (jogo de cartas e app), seis combinados e caminhos para professores, pesquisa e parceiros.">
+<meta name="description" content="PolitiQ é educação política apartidária para o Ensino Médio: um jogo de cartas em que a turma vira um plenário e um app de desafios curtos, em construção.">
 <meta name="theme-color" content="#2B4FD8">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="PolitiQ">
 <meta property="og:title" content="PolitiQ · Política se aprende jogando">
-<meta property="og:description" content="Educação cívica apartidária para o Ensino Médio: um jogo de cartas em que a turma vira um plenário e um app de desafios curtos.">
+<meta property="og:description" content="PolitiQ é educação política apartidária para o Ensino Médio: um jogo de cartas em que a turma vira um plenário e um app de desafios curtos, em construção.">
 <meta property="og:image" content="https://politiq.encoredesignstudio.com.br/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,12 +24,11 @@
 <link rel="preload" href="assets/fonts/dm-sans-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/tokens.css">
 <link rel="stylesheet" href="assets/css/main.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PolitiQ","url":"https://politiq.encoredesignstudio.com.br/","description":"Iniciativa apartidária de educação cívica para o Ensino Médio.","email":"isabella.tragante11@gmail.com","founder":{"@type":"Person","name":"Isabella Tragante de Siqueira"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PolitiQ","url":"https://politiq.encoredesignstudio.com.br/","description":"Educação política apartidária para o Ensino Médio.","email":"isabella.tragante11@gmail.com","founder":{"@type":"Person","name":"Isabella Tragante de Siqueira"}}</script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<!-- Ícones cívicos: os mesmos das cartas do Plenário. Pictogramas da ficha logo abaixo. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
  <symbol id="i-livro" viewBox="0 0 48 48"><path fill="currentColor" d="M3 9h17c3 0 4 2 4 4v27c0-2-2-3-4-3H3zM45 9H28c-3 0-4 2-4 4v27c0-2 2-3 4-3h17z"/></symbol>
  <symbol id="i-titulo" viewBox="0 0 48 48"><rect x="4" y="10" width="40" height="28" rx="4" fill="currentColor"/><rect x="9" y="17" width="10" height="11" rx="2" fill="#fff"/><path d="M24 19h14M24 26h10" stroke="#fff" stroke-width="3"/></symbol>
@@ -49,27 +48,26 @@
 
 <header class="topo">
  <div class="container">
-  <a class="logo" href="#inicio" aria-label="PolitiQ, voltar ao início">politi<b>Q</b></a>
+  <a class="logo" href="index.html" aria-label="PolitiQ, página inicial">politi<b>Q</b></a>
   <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav class="menu" id="menu" aria-label="Principal">
    <ul>
-    <li><a href="#sobre">Sobre</a></li>
-    <li><a href="#jogo">O jogo</a></li>
-    <li><a href="#app">O app</a></li>
-    <li><a href="#pesquisa">Pesquisa</a></li>
+    <li><a href="professores.html">Professores</a></li>
+    <li><a href="pesquisa.html">Pesquisa</a></li>
+    <li><a href="parceiros.html">Parceiros</a></li>
    </ul>
-   <a class="botao botao--azul" href="#participe">Participe</a>
+   <a class="botao botao--azul" href="index.html#experimente">Experimente</a>
   </nav>
  </div>
 </header>
 
 <main id="conteudo">
 
-<!-- 1. Abertura (registro A): a carta é o elemento visual; os ladrilhos são a mesa -->
+<!-- 1. Topo -->
 <section class="abertura" id="inicio" aria-labelledby="titulo-inicio">
  <div class="container">
   <div class="abertura__titulo">
-   <p class="selo-apartidario"><i aria-hidden="true"></i>Educação cívica apartidária · Ensino Médio</p>
+   <p class="selo-apartidario"><i aria-hidden="true"></i>Educação política apartidária · Ensino Médio</p>
    <h1 class="display" id="titulo-inicio">Política se aprende jogando</h1>
   </div>
   <figure class="leque" aria-labelledby="leque-legenda">
@@ -93,30 +91,30 @@
    <figcaption id="leque-legenda">Cartas reais do Plenário: uma Pauta, o Contexto de quem é afetado, uma Bancada e uma Articulação.</figcaption>
   </figure>
   <div class="abertura__texto">
-   <p class="lead">Um jogo de cartas em que a turma vira um plenário e um app de desafios curtos. O PolitiQ ajuda adolescentes de 15 a 17 anos a entender como as decisões públicas são tomadas no Brasil, começando do zero.</p>
+   <p class="lead">Um jogo de cartas em que a turma vira um plenário, já pronto para impressão de teste. E um app de desafios curtos, em construção. Apartidário, para o Ensino Médio.</p>
    <div class="acoes">
-    <a class="botao botao--azul" href="#experimente">Sou estudante: quero votar <span class="seta" aria-hidden="true">→</span></a>
-    <a class="botao" href="#participe">Sou professor ou escola</a>
+    <a class="botao botao--azul" href="#experimente">Vote numa proposta real <span class="seta" aria-hidden="true">→</span></a>
+    <a class="botao" href="professores.html">Sou professor ou escola</a>
    </div>
   </div>
  </div>
 </section>
 
-<!-- 2. Problema (registro B) -->
+<!-- 2. Por que existe -->
 <section class="secao problema" id="sobre" aria-labelledby="titulo-problema">
  <div class="container">
   <p class="rotulo cabeca-rotulo">Por que o PolitiQ existe</p>
   <h2 class="display frase" id="titulo-problema">Aos 16 já dá pra votar. <span>Entender como funciona, nem sempre.</span></h2>
   <ol class="colunas">
-   <li><h3>Politiquês</h3><p>Emenda, tramitação, maioria simples. Termos que parecem feitos para afastar quem está começando.</p></li>
-   <li><h3>Decoreba</h3><p>Quando o tema aparece na escola, costuma virar lista para decorar, e não algo para experimentar.</p></li>
-   <li><h3>Quem cobrar?</h3><p>Sem saber quem cuida do quê, fica difícil cobrar a pessoa certa quando algo dá errado.</p></li>
+   <li><h3>Politiquês</h3><p>Emenda, tramitação, quórum: a palavra difícil afasta antes de a ideia chegar.</p></li>
+   <li><h3>Decoreba</h3><p>O tema vira lista para a prova, não algo para viver.</p></li>
+   <li><h3>Quem cobrar?</h3><p>Sem saber quem decide o quê, a cobrança vai para a pessoa errada.</p></li>
   </ol>
-  <p class="fecho">O PolitiQ troca a decoreba pela experiência: <mark>ler uma proposta, ouvir quem é afetado, negociar e votar.</mark></p>
+  <p class="fecho">O PolitiQ troca a decoreba pela experiência: <mark>ler a proposta, ouvir quem é afetado, negociar e votar.</mark></p>
  </div>
 </section>
 
-<!-- 3. Experimente (registro A): cartas reais, urna, Voto às Cegas -->
+<!-- 3. Experimente -->
 <section class="secao experimente" id="experimente" aria-labelledby="titulo-experimente">
  <div class="container">
   <div class="cabeca">
@@ -196,6 +194,7 @@
     <p><b>Foi a ideia que pesou no seu voto, ou o nome de quem propôs?</b> No Plenário, quem vira a carta é o mediador, e essa pergunta abre a conversa da turma.</p>
     <p>Na mesa, a conversa ainda pode mudar o texto antes do voto. No exemplo do Regimento, os Estudantes propõem uma Emenda liberando o celular no recreio, e a turma aprova essa versão negociada.</p>
     <button class="botao" type="button" id="t-denovo">Votar de novo</button>
+    <p class="depois__ponte">Gostou? É assim que funciona uma rodada do Plenário em sala. <a href="professores.html">Veja como é a aula</a></p>
    </div>
    <aside class="depois__tramitacao" aria-labelledby="tramitacao-titulo">
     <h3 id="tramitacao-titulo">Como essa lei andou</h3>
@@ -204,31 +203,24 @@
      <li><time>Tramitação</time><span>O projeto recebe outras propostas sobre o tema, ganha um texto substitutivo na Câmara e passa pelo Senado como PL 4932/2024.</span></li>
      <li><time datetime="2025-01-13">13/01/2025</time><span>Vira a Lei 15.100: vale para a educação básica e inclui o recreio e os intervalos, com exceções pedagógicas, de acessibilidade e de saúde.</span></li>
     </ol>
-    <p class="fontes">O texto da carta é o da lei aprovada. Fontes: <a href="https://www.camara.leg.br/propostas-legislativas/945492">Câmara dos Deputados</a>, <a href="https://www25.senado.leg.br/web/atividade/materias/-/materia/166801">Senado Federal</a> e <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15100.htm">Lei 15.100/2025</a>.</p>
+    <p class="fontes">O texto da carta é o da lei aprovada. Fontes: <a href="https://www.camara.leg.br/propostas-legislativas/945492">ver a proposta na Câmara dos Deputados</a>, <a href="https://www25.senado.leg.br/web/atividade/materias/-/materia/166801">Senado Federal</a> e <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15100.htm">Lei 15.100/2025</a>.</p>
    </aside>
   </div>
  </div>
 </section>
 
-<!-- 4. Produtos (registro B) -->
+<!-- 4. Dois formatos -->
 <section class="secao produtos" id="produtos" aria-labelledby="titulo-produtos">
  <div class="container">
   <div class="cabeca">
-   <p class="rotulo">Os produtos</p>
-   <h2 class="titulo-b" id="titulo-produtos">Dois formatos que se completam: um para a sala, outro para o bolso</h2>
+   <p class="rotulo">Dois formatos</p>
+   <h2 class="titulo-b" id="titulo-produtos">Um para a sala, outro para o bolso</h2>
   </div>
-  <ol class="fluxo" aria-label="Como app e jogo funcionam juntos">
-   <li><span class="quando">Antes</span><span class="onde onde--app">App</span><p>Um desafio curto mostra o que a turma já sabe sobre o tema.</p></li>
-   <li><span class="quando">Na aula</span><span class="onde onde--jogo">Plenário</span><p>A turma vira plenário: lê a Pauta, negocia e vota.</p></li>
-   <li><span class="quando">Depois</span><span class="onde onde--app">App</span><p>Um novo desafio mostra o que mudou em cada conceito.</p></li>
-  </ol>
-  <p class="nota">É assim que app e jogo foram desenhados para funcionar juntos. O ciclo completo ainda não foi testado em sala de aula.</p>
-
   <article class="produto produto--jogo" id="jogo" aria-labelledby="titulo-jogo">
    <div class="produto__texto">
-    <p class="estagio estagio--teste"><i aria-hidden="true"></i>Protótipo impresso</p>
-    <h3 id="titulo-jogo">O Plenário</h3>
-    <p class="lead">Um jogo de cartas em que a turma vira um plenário: as bancadas leem propostas de lei, negociam e votam. Só depois do voto a carta vira e mostra quem propôs a lei de verdade e o que aconteceu com ela.</p>
+    <p class="estagio estagio--teste"><i aria-hidden="true"></i>Pronto para impressão de teste</p>
+    <h3 id="titulo-jogo">O Plenário, jogo de cartas</h3>
+    <p class="lead">79 cartas, 50 minutos, de 6 a 36 alunos. A turma se divide em bancadas, lê propostas de lei reais, negocia e vota.</p>
     <dl class="ficha">
      <div><svg aria-hidden="true"><use href="#p-relogio"/></svg><dt>Partida</dt><dd>50 min</dd></div>
      <div><svg aria-hidden="true"><use href="#p-bancadas"/></svg><dt>Bancadas</dt><dd>3 a 6</dd></div>
@@ -237,6 +229,7 @@
      <div><svg aria-hidden="true"><use href="#p-cartas"/></svg><dt>Cartas</dt><dd>79</dd></div>
      <div><svg aria-hidden="true"><use href="#p-modos"/></svg><dt>Modos</dt><dd>2</dd></div>
     </dl>
+    <a class="link-forte" href="professores.html">Como é a aula <span aria-hidden="true">→</span></a>
    </div>
    <figure class="produto__objeto" aria-labelledby="objeto-legenda">
     <div class="objeto">
@@ -249,32 +242,14 @@
     <figcaption id="objeto-legenda">Anatomia da Pauta: número e selo (real ou simulação), título, a proposta exatamente como vai ser votada e o que está em jogo.</figcaption>
    </figure>
   </article>
-
-  <div class="caixa">
-   <div class="caixa__texto">
-    <h4>O que vem na caixa</h4>
-    <p><b>79 cartas em 6 tipos</b>, cada tipo com uma cor e um ícone, e o <b>Regimento Interno</b>: o livreto de regras, com exemplo de rodada, glossário e dicas para quem media.</p>
-    <p>Quem media pode ser o professor ou alguém da turma: lê as cartas, controla o tempo e conduz a conversa, mas não vota. Ninguém precisa saber de política antes, porque toda palavra difícil vem explicada na própria carta.</p>
-    <p class="nota">Também vai precisar: um celular ou relógio para marcar o tempo, e papel e caneta para cada bancada.</p>
-   </div>
-   <ul class="indice" aria-label="Os 6 tipos de carta">
-    <li class="indice__item carta--pauta"><span class="indice__cor"><svg aria-hidden="true"><use href="#i-livro"/></svg></span><b>20</b><span class="indice__nome">Pautas</span><span class="indice__papel">A proposta de lei votada. Frente: o texto. Verso: quem propôs.</span><span class="indice__modo">Nos dois modos</span></li>
-    <li class="indice__item carta--contexto"><span class="indice__cor"><svg aria-hidden="true"><use href="#i-titulo"/></svg></span><b>20</b><span class="indice__nome">Contextos</span><span class="indice__papel">A história de alguém afetado por cada Pauta.</span><span class="indice__modo">Nos dois modos</span></li>
-    <li class="indice__item carta--bancada"><span class="indice__cor"><svg aria-hidden="true"><use href="#i-mega"/></svg></span><b>7</b><span class="indice__nome">Bancadas</span><span class="indice__papel">O grupo da sociedade que cada equipe representa.</span><span class="indice__modo">Nos dois modos</span></li>
-    <li class="indice__item carta--articulacao"><span class="indice__cor"><svg aria-hidden="true"><use href="#i-micro"/></svg></span><b>10</b><span class="indice__nome">Articulações</span><span class="indice__papel">Jogadas de negociação, como Emenda e Acordo.</span><span class="indice__modo">3 no básico, 10 no completo</span></li>
-    <li class="indice__item carta--acontecimento"><span class="indice__cor"><svg aria-hidden="true"><use href="#i-painel"/></svg></span><b>10</b><span class="indice__nome">Acontecimentos</span><span class="indice__papel">Imprevistos que mudam a rodada.</span><span class="indice__modo">Só no completo</span></li>
-    <li class="indice__item carta--missao"><span class="indice__cor"><svg aria-hidden="true"><use href="#i-carimbo"/></svg></span><b>12</b><span class="indice__nome">Missões</span><span class="indice__papel">Um objetivo secreto para cada bancada.</span><span class="indice__modo">Só no completo</span></li>
-   </ul>
-  </div>
-
   <article class="produto produto--app" id="app" aria-labelledby="titulo-app">
    <div class="produto__texto">
-    <p class="estagio"><i aria-hidden="true"></i>Em desenvolvimento</p>
+    <p class="estagio"><i aria-hidden="true"></i>Em construção</p>
     <h3 id="titulo-app">O app</h3>
-    <p class="lead">Desafios curtos, no celular, sobre como o poder funciona no Brasil, com linguagem para quem está começando do zero.</p>
+    <p class="lead">Desafios curtos no celular, numa trilha em que cada conceito abre o próximo.</p>
    </div>
    <div class="produto__texto">
-    <p>As aulas seguem uma trilha: cada uma só libera depois das que ela pede, os chamados pré-requisitos, e termina com um quiz. No Voto às Cegas, a pessoa decide sobre um projeto de lei antes de saber quem propôs, e o voto não é salvo. É a base dos desafios de antes e depois do Plenário e da pesquisa em Knowledge Tracing.</p>
+    <p>Cada aula termina com um quiz. No Voto às Cegas, a pessoa decide sobre um projeto de lei antes de saber quem propôs, e o voto não é salvo. Começa pela Constituição e chega em como uma lei nasce.</p>
     <p class="nota">Versão web, para funcionar em qualquer celular sem instalar nada.</p>
    </div>
    <figure class="telas" aria-labelledby="telas-legenda">
@@ -290,63 +265,13 @@
  </div>
 </section>
 
-<!-- 5. A partida (registro B): diagrama primeiro, texto depois -->
-<section class="secao partida" id="partida" aria-labelledby="titulo-partida">
- <div class="container">
-  <div class="cabeca">
-   <p class="rotulo">Como funciona uma partida</p>
-   <h2 class="titulo-b" id="titulo-partida">Três propostas de lei numa aula de 50 minutos</h2>
-  </div>
-  <ol class="passos" aria-label="Os passos de uma partida">
-   <li class="carta--bancada"><span class="passos__cor"><svg aria-hidden="true"><use href="#i-mega"/></svg></span><h3>Bancadas</h3><p>A turma se divide em 3 a 6 bancadas. Cada uma fala por um grupo da sociedade.</p></li>
-   <li class="carta--pauta"><span class="passos__cor"><svg aria-hidden="true"><use href="#i-livro"/></svg></span><h3>Pauta e Contexto</h3><p>Lê-se a proposta e a história de quem vai sentir a decisão.</p></li>
-   <li class="carta--articulacao"><span class="passos__cor"><svg aria-hidden="true"><use href="#i-micro"/></svg></span><h3>Conversa</h3><p>As bancadas dizem como pensam votar e negociam, com Emenda, Acordo ou Adiamento.</p></li>
-   <li class="carta--acontecimento passos__completo"><span class="passos__cor"><svg aria-hidden="true"><use href="#i-painel"/></svg></span><h3>Acontecimento</h3><p>Um imprevisto muda a rodada.</p><span class="passos__tag">Só no modo completo</span></li>
-   <li class="carta--missao"><span class="passos__cor"><svg aria-hidden="true"><use href="#i-urna"/></svg></span><h3>Voto e carta virada</h3><p>Um voto por bancada. Depois, o Voto às Cegas mostra a lei de verdade.</p></li>
-  </ol>
-  <div class="rodada">
-   <h3 class="rotulo rotulo--forte">Uma rodada do modo básico, cerca de 10 minutos</h3>
-   <ol class="barra">
-    <li style="--min:1;background:var(--azul);color:var(--branco)"><b>Ler</b><span>1 min</span></li>
-    <li style="--min:5;background:var(--rosa)"><b>Conversar</b><span>5 min</span></li>
-    <li style="--min:1;background:var(--amarelo)"><b>Votar</b><span>1 min</span></li>
-    <li style="--min:3;background:var(--branco)"><b>Virar a carta</b><span>3 min</span></li>
-   </ol>
-   <div class="escala" aria-hidden="true"><span>0</span><span>5 min</span><span>10 min</span></div>
-   <p>São 3 rodadas, uma para cada Pauta, e 10 minutos de conversa final, que o Regimento chama de o momento em que a maior parte do aprendizado acontece.</p>
-  </div>
-  <div class="regras">
-   <section>
-    <h3>Votação</h3>
-    <p class="grande">1 voto por bancada</p>
-    <p>Mais sim que não aprova. Empate rejeita. Uma bancada pode se abster, e a abstenção não conta para nenhum lado.</p>
-   </section>
-   <section>
-    <h3>Meta da turma</h3>
-    <p class="grande">A turma vence junta</p>
-    <p>Se pelo menos 2 das 3 Pautas forem decididas com 4 bancadas ou mais do mesmo lado. Com 3 bancadas, as 3 votam juntas. Vale para aprovar e para rejeitar.</p>
-   </section>
-   <section>
-    <h3>Papéis que giram</h3>
-    <ol class="papeis">
-     <li data-n="1"><span><b>Porta-voz</b> fala pela bancada e anuncia o voto.</span></li>
-     <li data-n="2"><span><b>Negociador</b> propõe emendas e acordos.</span></li>
-     <li data-n="3"><span><b>Leitor do Contexto</b> lembra quem é afetado.</span></li>
-     <li data-n="4"><span><b>Anotador</b> registra emendas e acordos.</span></li>
-    </ol>
-   </section>
-  </div>
-  <p class="objetivo"><b>O objetivo pedagógico</b> é praticar o que a política pede de verdade: ouvir quem pensa diferente, juntar apoio em torno de uma ideia e descobrir que muita lei nasce de uma versão negociada.</p>
- </div>
-</section>
-
-<!-- 6. Combinados (registro A): manifesto em linhas -->
+<!-- 5. Seis promessas -->
 <section class="secao combinados" id="combinados" aria-labelledby="titulo-combinados">
  <div class="container">
   <div class="cabeca">
    <p class="rotulo">Nossos combinados</p>
-   <h2 class="display titulo-a" id="titulo-combinados">O apartidarismo é regra de jogo</h2>
-   <p class="lead">Estes seis combinados estão escritos no Regimento Interno e valem para o app, o jogo e a sala. Eles existem para que qualquer turma consiga conversar sobre política sem briga.</p>
+   <h2 class="display titulo-a" id="titulo-combinados">Seis promessas para o jogo, o app e a sala</h2>
+   <p class="lead">É isso que quer dizer apartidário no PolitiQ. Os seis combinados estão escritos no Regimento Interno do Plenário.</p>
   </div>
   <ol class="manifesto">
    <li><span class="n">1</span><h3>Pessoas, não lados</h3><p>As bancadas representam grupos da sociedade, não partidos nem ideologias.</p></li>
@@ -360,157 +285,36 @@
  </div>
 </section>
 
-<!-- 7. Pesquisa (registro B, o mais silencioso) -->
-<section class="secao pesquisa" id="pesquisa" aria-labelledby="titulo-pesquisa">
+<!-- 6. Escolha seu caminho -->
+<section class="secao participe" id="caminhos" aria-labelledby="titulo-caminhos">
  <div class="container">
   <div class="cabeca">
-   <p class="rotulo">Pesquisa e fundamentação</p>
-   <h2 class="titulo-b" id="titulo-pesquisa">Medir o que a turma aprendeu, conceito por conceito</h2>
-  </div>
-  <div class="pesquisa__abre">
-   <div class="pesquisa__passo">
-    <p class="pesquisa__n">Uma analogia</p>
-    <p>Pense numa professora que, a cada exercício corrigido, ajusta o que acha que cada aluno já sabe. Ela não decide tudo por uma prova só: vai somando pistas.</p>
-   </div>
-   <div class="pesquisa__passo">
-    <p class="pesquisa__n">O problema</p>
-    <p>Uma prova mostra o que a pessoa acertou num dia. Não mostra o que ela já sabia antes, o que aprendeu no caminho nem o que ainda falta. Para quem ensina, o mais útil é a trajetória.</p>
-   </div>
-   <div class="pesquisa__passo">
-    <p class="pesquisa__n">A ideia</p>
-    <p><b>Knowledge Tracing</b> é o nome de um conjunto de técnicas que estimam, a partir das respostas ao longo do tempo, a chance de cada pessoa já dominar cada conceito.</p>
-   </div>
-  </div>
-
-  <figure class="simulacao" aria-labelledby="sim-titulo">
-   <div class="simulacao__cabeca">
-    <h3 id="sim-titulo">Experimente a ideia</h3>
-    <p>Marque respostas de uma pessoa sobre um mesmo conceito e veja a estimativa mudar.</p>
-   </div>
-   <div class="simulacao__corpo">
-    <div class="simulacao__controles">
-     <button class="botao botao--acao" type="button" id="sim-acerto">Acertou</button>
-     <button class="botao" type="button" id="sim-erro">Errou</button>
-     <button class="botao botao--texto" type="button" id="sim-zerar">Recomeçar</button>
-    </div>
-    <ol class="simulacao__respostas" id="sim-respostas" aria-label="Respostas marcadas"></ol>
-    <div class="simulacao__medidor">
-     <div class="simulacao__barra" aria-hidden="true"><span id="sim-barra"></span></div>
-     <p id="sim-texto" aria-live="polite">Chance estimada de já dominar o conceito: <b>20%</b></p>
-    </div>
-   </div>
-   <figcaption>Simulação ilustrativa com valores de exemplo, no modelo mais clássico (BKT). Não usa dados de estudantes. Um erro baixa a estimativa, mas não zera, porque qualquer pessoa pode errar por descuido ou acertar no chute.</figcaption>
-  </figure>
-
-  <ol class="ciclo" aria-label="Como o Knowledge Tracing acompanha a aprendizagem">
-   <li><h3>Conhecimento inicial</h3><p>O que a pessoa já sabe antes de começar.</p></li>
-   <li><h3>Atividades</h3><p>Desafios no app e partidas do Plenário.</p></li>
-   <li><h3>Respostas</h3><p>Cada acerto ou erro vira uma pista.</p></li>
-   <li><h3>Estimativa</h3><p>O modelo calcula a chance de cada conceito estar dominado.</p></li>
-   <li><h3>Evolução</h3><p>Fica visível o que a turma já domina e o que vem depois.</p></li>
-  </ol>
-
-  <div class="pesquisa__proposta">
-   <p>A proposta de pesquisa compara três formas de fazer essa estimativa: um modelo estatístico clássico (BKT), um modelo de redes neurais (DKT) e um modelo que usa o próprio mapa de conceitos do app e seus pré-requisitos. A pergunta é qual delas acompanha melhor a aprendizagem de educação cívica no Ensino Médio.</p>
-  </div>
-
-  <div class="estado">
-   <section><h3><i style="background:var(--tinta)" aria-hidden="true"></i>Feito</h3><ul><li>79 cartas e Regimento Interno escritos e prontos para impressão.</li><li>Pautas reais conferidas em fontes oficiais.</li><li>Finalista do Startup One FIAP 2026.</li></ul></section>
-   <section><h3><i style="background:var(--laranja)" aria-hidden="true"></i>Em desenvolvimento</h3><ul><li>Web app de desafios.</li><li>Mapa de conceitos com pré-requisitos, em revisão.</li></ul></section>
-   <section><h3><i style="background:var(--azul)" aria-hidden="true"></i>Em investigação</h3><ul><li>Proposta de pesquisa em Knowledge Tracing com desafios antes e depois do jogo.</li><li>Comparação entre BKT, DKT e grafo de pré-requisitos.</li></ul></section>
-   <section><h3><i style="background:var(--branco)" aria-hidden="true"></i>Futuro</h3><ul><li>Primeiros testes em sala de aula em 2027.</li><li>Coleta de dados só com aprovação de comitê de ética e autorização das famílias.</li></ul></section>
-  </div>
-  <p class="ressalva">Nenhum resultado de aprendizagem foi medido ainda. Quando houver, ele vai aparecer aqui com método e fonte. E o voto das partidas nunca vira dado.</p>
- </div>
-</section>
-
-<!-- 8. Trajetória -->
-<section class="secao trajetoria" id="trajetoria" aria-labelledby="titulo-trajetoria">
- <div class="container">
-  <div class="cabeca">
-   <p class="rotulo">Trajetória</p>
-   <h2 class="titulo-b" id="titulo-trajetoria">De ideia a protótipo em 2026</h2>
-  </div>
-  <div class="trajetoria__grid">
-   <ol class="linhas">
-    <li><time>2026</time><p>O PolitiQ entra no Startup One da FIAP e fica entre os finalistas, numa disputa com mais de 450 grupos.</p><span class="linhas__tag">Feito</span></li>
-    <li><time datetime="2026-10">Out 2026</time><p>Primeiros protótipos das cartas do Plenário.</p><span class="linhas__tag">Feito</span></li>
-    <li><time datetime="2026-11">Nov 2026</time><p>Regimento Interno e as 79 cartas prontos para impressão de teste, com modo básico e completo.</p><span class="linhas__tag">Feito</span></li>
-    <li><time datetime="2026-12">Dez 2026</time><p>Site institucional.</p><span class="linhas__tag">Feito</span></li>
-    <li class="previsto"><time datetime="2027">2027</time><p>Primeiros testes do Plenário em sala de aula, com professores parceiros.</p><span class="linhas__tag">Previsto</span></li>
-   </ol>
-   <aside class="quem">
-    <p class="rotulo">Quem faz</p>
-    <h3>Isabella Tragante de Siqueira</h3>
-    <p>Criadora do PolitiQ. Escreveu o Regimento e as cartas do Plenário e cuida do produto de ponta a ponta: pesquisa, design e desenvolvimento. Estuda Web Design na FIAP.</p>
-   </aside>
-  </div>
- </div>
-</section>
-
-<!-- 9. Participe (registro A, azul) -->
-<section class="secao participe" id="participe" aria-labelledby="titulo-participe">
- <div class="container">
-  <div class="cabeca">
-   <p class="rotulo">Participe</p>
-   <h2 class="display titulo-a" id="titulo-participe">Vamos levar o plenário para a sua sala?</h2>
-   <p class="lead">O PolitiQ procura quem queira testar, revisar e construir junto. Cada caminho abre um e-mail com o assunto pronto.</p>
+   <p class="rotulo">Escolha seu caminho</p>
+   <h2 class="display titulo-a" id="titulo-caminhos">Por onde você quer entrar?</h2>
   </div>
   <ul class="caminhos">
-   <li><a href="mailto:isabella.tragante11@gmail.com?subject=Professor(a)%3A%20quero%20testar%20o%20Plen%C3%A1rio"><h3>Professores</h3><p>Teste o Plenário com a sua turma e ajude a ajustar as regras.</p><span class="seta" aria-hidden="true">→</span></a></li>
-   <li><a href="mailto:isabella.tragante11@gmail.com?subject=Escola%3A%20PolitiQ%20na%20nossa%20escola"><h3>Escolas e redes</h3><p>Converse sobre aplicar o PolitiQ na sua escola ou rede de ensino.</p><span class="seta" aria-hidden="true">→</span></a></li>
-   <li><a href="mailto:isabella.tragante11@gmail.com?subject=Pesquisa%3A%20colabora%C3%A7%C3%A3o%20com%20o%20PolitiQ"><h3>Pesquisa</h3><p>Colabore com a pesquisa em Knowledge Tracing e educação cívica.</p><span class="seta" aria-hidden="true">→</span></a></li>
-   <li><a href="mailto:isabella.tragante11@gmail.com?subject=Parceria%20com%20o%20PolitiQ"><h3>Parceiros</h3><p>Apoie o desenvolvimento do app e a produção do jogo.</p><span class="seta" aria-hidden="true">→</span></a></li>
+   <li><a href="professores.html"><h3>Sou professor ou escola</h3><p>Quero testar o Plenário com a minha turma.</p><span class="seta" aria-hidden="true">→</span></a></li>
+   <li><a href="pesquisa.html"><h3>Sou pesquisador</h3><p>Quero entender a pesquisa por trás do app.</p><span class="seta" aria-hidden="true">→</span></a></li>
+   <li><a href="parceiros.html"><h3>Quero apoiar</h3><p>Tenho interesse em parceria ou financiamento.</p><span class="seta" aria-hidden="true">→</span></a></li>
   </ul>
-  <div class="contato">
-   <div>
-    <h3 class="display contato__titulo">Fale direto</h3>
-    <div class="email-linha">
-     <a href="mailto:isabella.tragante11@gmail.com" id="email">isabella.tragante11@gmail.com</a>
-     <button class="mini" type="button" id="copiar">Copiar e-mail</button>
-    </div>
-    <p class="aviso" id="aviso-copia" aria-live="polite"></p>
-   </div>
-   <form class="form" id="form" novalidate aria-labelledby="form-titulo">
-    <h3 id="form-titulo">Ou monte sua mensagem aqui</h3>
-    <div class="campos">
-     <div class="campo"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required aria-describedby="e-nome"><span class="erro" id="e-nome"></span></div>
-     <div class="campo"><label for="f-email">Seu e-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><span class="erro" id="e-email"></span></div>
-     <div class="campo campo--cheio"><label for="f-perfil">Você é</label>
-      <select id="f-perfil" name="perfil" required aria-describedby="e-perfil">
-       <option value="">Escolha uma opção</option>
-       <option>Professor ou professora</option>
-       <option>Escola ou rede de ensino</option>
-       <option>Pesquisa ou universidade</option>
-       <option>Parceiro ou investidor</option>
-       <option>Estudante</option>
-       <option>Outro</option>
-      </select><span class="erro" id="e-perfil"></span></div>
-     <div class="campo campo--cheio"><label for="f-msg">Mensagem</label><textarea id="f-msg" name="mensagem" required aria-describedby="e-msg"></textarea><span class="erro" id="e-msg"></span></div>
-    </div>
-    <div class="rodape-form">
-     <button class="botao botao--acao" type="submit">Abrir no meu e-mail</button>
-     <p class="ajuda">A mensagem abre pronta no seu app de e-mail, para você revisar e enviar. Nada é enviado por este site.</p>
-    </div>
-    <p class="status" id="status" role="status"></p>
-   </form>
-  </div>
  </div>
 </section>
+
 </main>
 
 <footer class="rodape">
  <div class="container">
   <div>
-   <a class="logo" href="#inicio">politi<b>Q</b></a>
-   <p>Iniciativa apartidária de educação cívica para o Ensino Médio. Criação: Isabella Tragante de Siqueira. © 2026 PolitiQ.</p>
+   <a class="logo" href="index.html">politi<b>Q</b></a>
+   <p>Criado por Isabella Tragante de Siqueira. © 2026 PolitiQ.</p>
+   <p class="rodape__selo">Finalista Startup One FIAP 2026</p>
   </div>
   <nav aria-label="Rodapé">
    <ul>
-    <li><a href="#jogo">O jogo</a></li>
-    <li><a href="#app">O app</a></li>
-    <li><a href="#pesquisa">Pesquisa</a></li>
-    <li><a href="mailto:isabella.tragante11@gmail.com">Contato</a></li>
+    <li><a href="professores.html">Professores</a></li>
+    <li><a href="pesquisa.html">Pesquisa</a></li>
+    <li><a href="parceiros.html">Parceiros</a></li>
+    <li><a href="mailto:isabella.tragante11@gmail.com">isabella.tragante11@gmail.com</a></li>
    </ul>
   </nav>
  </div>

@@ -19,7 +19,7 @@
 
   /* Item do menu da seção visível */
   const links = $$('.menu ul a');
-  const alvos = links.map(a => $(a.getAttribute('href'))).filter(Boolean);
+  const alvos = links.filter(a => a.getAttribute('href').startsWith('#')).map(a => $(a.getAttribute('href'))).filter(Boolean);
   if ('IntersectionObserver' in window && alvos.length) {
     const obsMenu = new IntersectionObserver(entradas => {
       entradas.forEach(en => {
