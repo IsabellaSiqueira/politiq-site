@@ -304,7 +304,7 @@ a:hover .seta{transform:translateX(4px)}
 @media (max-width:900px){.regras{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){
   .barra{flex-direction:column}
-  .barra li{border-right:0;border-bottom:var(--borda);min-height:0;flex-direction:row;justify-content:space-between;align-items:baseline}
+  .barra li{flex:none;border-right:0;border-bottom:var(--borda);min-height:0;flex-direction:row;justify-content:space-between;align-items:baseline}
   .barra li:last-child{border-bottom:0}
   .escala{display:none}
 }
@@ -339,6 +339,7 @@ a:hover .seta{transform:translateX(4px)}
 .simulacao__controles{display:flex;flex-wrap:wrap;gap:var(--e-3)}
 .simulacao__respostas{display:flex;flex-wrap:wrap;gap:8px;min-height:40px;margin-top:var(--e-5)}
 .simulacao__respostas li{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:700;border:2px solid var(--tinta);font-size:.9375rem}
+.simulacao__respostas:empty{min-height:0;margin-top:0}
 .simulacao__respostas .ok{background:var(--verde)}
 .simulacao__respostas .erro{background:var(--branco)}
 .simulacao__medidor{margin-top:var(--e-5)}
@@ -443,3 +444,12 @@ a:hover .seta{transform:translateX(4px)}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 @media print{.topo,.abrir-menu,.urna,.form,.simulacao{display:none}}
+
+/* Ajustes de celular */
+@media (max-width:600px){
+  .carta--mini .carta__selo{display:none}
+  .carta--mini .carta__linha{font-size:.6875rem}
+  .carta--mini .carta__titulo{font-size:.6875rem;line-height:1.2}
+  .leque figcaption{margin-top:24%}
+  .objeto{max-width:300px;padding:20px 36px 20px 4px}
+}
